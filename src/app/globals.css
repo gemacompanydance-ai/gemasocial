@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-violet: #8B5CF6;
+  --color-brand-violet-dark: #6D28D9;
+  --color-brand-violet-light: #DDD6FE;
+  --color-brand-pink: #EC4899;
+  --color-brand-pink-light: #FCE7F3;
+  --color-brand-blue: #3B82F6;
+  --color-brand-blue-light: #DBEAFE;
+  --color-brand-dark: #1F2937;
+
+  --color-status-paid: #10B981;
+  --color-status-paid-bg: #D1FAE5;
+  --color-status-partial: #F59E0B;
+  --color-status-partial-bg: #FEF3C7;
+  --color-status-pending: #EF4444;
+  --color-status-pending-bg: #FEE2E2;
+}
+
+:root {
+  --background: #F8F7FF;
+  --foreground: #1F2937;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #DDD6FE #F8F7FF;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #F8F7FF;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #DDD6FE;
+  border-radius: 3px;
+}
